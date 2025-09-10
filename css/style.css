@@ -1,0 +1,170 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #1e293b;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-weight: 700;
+}
+
+.navbar {
+    background: #1e293b;
+}
+
+.navbar .nav-link {
+    color: #f8fafc !important;
+}
+
+.navbar .nav-link.active {
+    font-weight: bold;
+}
+
+/* Carousel Styles (Home page) */
+.carousel-bg-img {
+    height: 90vh;
+    object-fit: cover;
+}
+
+.carousel-gradient-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.7), rgba(15, 23, 42, 0.7));
+    z-index: 1;
+}
+
+.carousel-caption {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+.carousel-caption h1,
+.carousel-caption p {
+    text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.8);
+}
+
+/* About Page Image Adjustment */
+.about-page img {
+    width: 100%;
+    max-height: 300px; /* Reduced height specifically for About page */
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.about-page img:hover {
+    transform: scale(1.03);
+}
+
+/* Section Images (Home page etc.) */
+section img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+section img:hover {
+    transform: scale(1.03);
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.hover-scale {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+.progress-bar {
+    animation: progressBarFill 2s ease forwards;
+}
+
+@keyframes progressBarFill {
+    from {
+        width: 0;
+    }
+}
+
+#backToTopBtn {
+    display: none;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+#backToTopBtn:hover {
+    opacity: 1;
+}
+
+.modal-content {
+    border-radius: 20px;
+}
+
+.modal-body h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.modal-body p {
+    font-size: 1.25rem;
+}
+
+footer {
+    background: #1e293b;
+    color: #f8fafc;
+}
+
+footer p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background-color: #0f172a;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #1e293b;
+}
+
+.btn-warning {
+    background-color: #f59e0b;
+}
+
+.btn-warning:hover {
+    background-color: #d97706;
+}
