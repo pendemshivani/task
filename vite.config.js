@@ -21,7 +21,7 @@ export default defineConfig({
   root: ".",
   publicDir: "public", // copies images to dist/
   build: {
-    outDir: "dist",
+    outDir: "docs",
     rollupOptions: {
       // only CSS entry since you have no JS
       input: "css/style.css",
