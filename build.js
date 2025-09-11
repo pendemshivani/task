@@ -6,12 +6,12 @@ nunjucks.configure(".", { autoescape: true });
 
 const pages = ["index", "about", "contact", "login", "register"];
 
-if (!fs.existsSync("dist")) {
-  fs.mkdirSync("dist");
+if (!fs.existsSync("docs")) {
+  fs.mkdirSync("docs");
 }
 
 pages.forEach((page) => {
   const html = nunjucks.render(`${page}.njk`);
-  fs.writeFileSync(`dist/${page}.html`, html, "utf-8");
-  console.log(`✅ Rendered ${page}.njk → dist/${page}.html`);
+  fs.writeFileSync(`docs/${page}.html`, html, "utf-8");
+  console.log(`✅ Rendered ${page}.njk → docs/${page}.html`);
 });
